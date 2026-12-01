@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm Kshitij 👋
 
-<!--
-**Myukx/Myukx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at SRM Institute of Science and Technology | DevSecOps | Class of 2029
 
-Here are some ideas to get you started:
+I'm interested in software engineering, open-source development, AI infrastructure and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Working On
+
+- Developing proficiency in Python
+- Strengthening DSA and problem-solving in C++
+- Exploring open-source development
+- Learning Docker, CI/CD and cloud infrastructure
+
+### Languages & Tools
+
+![Tech Stack](https://skillicons.dev/icons?i=python,cpp,java,mysql,git,github,linux)
+
+### Areas of Interest
+
+- Backend Engineering
+- AI Agents & Infrastructure
+- DevSecOps
+- Open Source
+
+### Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kshitijsharma12/)
+
+---
+
+*Learning consistently. Building intentionally.*
